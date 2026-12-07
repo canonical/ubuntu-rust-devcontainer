@@ -15,7 +15,7 @@ RUN apt-get update \
         hyperfine ripgrep cargo-auditable cargo-mutants cargo-outdated \
         bash fish \
         autopkgtest dh-make dh-cargo git-buildpackage sbuild ubuntu-dev-tools devscripts bubblewrap \
-    && cargo install --locked --root /usr cargo-audit cargo-deny@0.22.2 cargo-vet cargo-vendor-filterer ubucargo lpcli@0.3.2 \
+    && cargo install --locked --root /usr cargo-audit cargo-deny@0.21.0 cargo-vet cargo-vendor-filterer ubucargo lpcli@0.3.2 \
     && apt-get clean -y \
     && rm -rf /var/lib/apt/lists/*
 
