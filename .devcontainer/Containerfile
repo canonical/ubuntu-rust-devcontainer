@@ -1,6 +1,8 @@
 ARG UBUNTU_RELEASE=26.10
 FROM ubuntu:$UBUNTU_RELEASE AS builder
-LABEL org.opencontainers.image.source https://github.com/canonical/ubuntu-rust-devcontainer
+LABEL org.opencontainers.image.source="https://github.com/canonical/ubuntu-rust-devcontainer"
+LABEL org.opencontainers.image.title="Ubuntu 26.10 - Rust 1.97 DevContainer"
+LABEL org.opencontainers.image.description="Ubuntu 26.10 DevContainer with Rust 1.97.1"
 
 RUN apt-get update \
     && DEBIAN_FRONTEND=noninteractive apt-get upgrade -y \
