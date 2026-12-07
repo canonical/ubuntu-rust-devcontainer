@@ -1,5 +1,5 @@
 {
-    "name": "Ubuntu 26.04 Rust 1.93 Distro DevContainer",
+    "name": "Ubuntu 26.04 Rust 1.97 Distro DevContainer",
     "dockerFile": "Containerfile",
     "customizations": {
         "vscode": {

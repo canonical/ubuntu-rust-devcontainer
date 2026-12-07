@@ -10,7 +10,7 @@ A ready-to-use [DevContainer](https://containers.dev/) for Ubuntu distro Rust so
 
 ### Rust Toolchain
 
-- Rust 1.93 (compiler, standard library, documentation, and source)
+- Rust 1.97 (compiler, standard library, documentation, and source)
 - Cargo (package manager)
 - rust-analyzer (IDE support via VS Code extension)
 - Clippy (linter)
