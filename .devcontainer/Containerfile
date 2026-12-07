@@ -1,6 +1,8 @@
 ARG UBUNTU_RELEASE=26.04
 FROM ubuntu:$UBUNTU_RELEASE AS builder
-LABEL org.opencontainers.image.source https://github.com/canonical/ubuntu-rust-devcontainer
+LABEL org.opencontainers.image.source="https://github.com/canonical/ubuntu-rust-devcontainer"
+LABEL org.opencontainers.image.title="Ubuntu 26.04 LTS - Rust 1.97 DevContainer"
+LABEL org.opencontainers.image.description="Ubuntu 26.04 LTS DevContainer with Rust 1.97.1"
 
 ARG RUST_VERSION=1.97
 RUN apt-get update \
