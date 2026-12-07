@@ -1,4 +1,5 @@
-# Ubuntu Rust DevContainer
+# [DEPRECATED] Ubuntu 26.04 LTS Rust 1.93 DevContainer
+**DEPRECATED:  Use ghcr.io/canonical/ubuntu-26.04-rust-1.97-devcontainer:latest instead.**
 
 A ready-to-use [DevContainer](https://containers.dev/) for Rust software development on Ubuntu 26.04.
 
